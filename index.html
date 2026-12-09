@@ -75,20 +75,84 @@ main{margin:0 auto}
 /* Avoid isolated last words without imposing fixed line breaks. */
 h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
+
+/* Local cover revision: logo above, quiet identity below, no blue banner. */
+#intro-view{min-height:calc(100svh - 56px);display:flex;flex-direction:column}
+#intro-view[hidden]{display:none}
+.cover-logo{display:flex;justify-content:center;padding-top:32px}
+.cover-logo img{display:block;width:150px;height:150px;object-fit:contain;mix-blend-mode:multiply}
+.hero{padding-top:48px;padding-bottom:48px}
+.cover-credits{display:flex;justify-content:space-between;gap:28px;margin-top:auto;padding:32px 0;color:var(--ink);font-size:16px;line-height:1.6;letter-spacing:0px;font-weight:400}
+.cover-credits p{margin:0}.cover-credits p:last-child{text-align:right}
+#details-view{padding-top:32px}
+@media(max-width:700px){#intro-view{min-height:calc(100svh - 32px)}.cover-logo{padding-top:24px}.cover-logo img{width:130px;height:130px}.hero{padding-top:40px;padding-bottom:40px}.cover-credits{padding:28px 0;font-size:16px;gap:20px}#details-view{padding-top:20px}}
+@media print{#intro-view{min-height:0}.cover-credits{margin-top:32px}.cover-logo{padding-top:0}}
+
+/* Morning-inspired cover, adapted to English and the studio palette. */
+#intro-view{min-height:calc(100svh - 56px);display:flex;flex-direction:column;justify-content:center;padding-top:38px}
+#intro-view[hidden]{display:none}
+.cover-frame{padding:30px;background:var(--brand);border-radius:24px}
+.cover-document{display:grid;grid-template-columns:1fr 1fr;background:white;border-radius:15px;overflow:hidden;min-height:510px}
+.cover-visual{display:flex;align-items:center;justify-content:center;padding:35px;background:#e8f7fc;overflow:hidden}
+.logo-disc{width:100%;max-width:330px;aspect-ratio:1;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center}
+.logo-disc img{width:85%;height:auto;display:block}
+.cover-copy{padding:45px 36px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left}
+.cover-recipient,.cover-sender,.cover-description,.cover-validity{font-size:16px;line-height:1.65;letter-spacing:0px;margin:0;color:var(--ink)}
+.cover-sender{margin-top:4px}.cover-copy h1{font-size:30px;line-height:1.25;letter-spacing:0px;font-weight:500;margin:25px 0 18px;text-wrap:balance}
+.cover-description{margin-bottom:19px}.cover-validity{margin-bottom:27px}
+.cover-open{background:var(--ink);color:white;font-size:16px;font-weight:500;letter-spacing:.015em;padding:12px 25px;text-decoration:none;border-radius:28px}
+.cover-open:hover{background:#36383b}
+.cover-business{display:flex;justify-content:center;align-items:center;gap:21px;padding:32px 0;font-size:16px;line-height:1.65;letter-spacing:0px}
+.cover-business img{width:88px;height:88px;object-fit:contain;mix-blend-mode:multiply}.cover-business p{margin:0}.cover-business p+p{margin-top:4px}
+@media(max-width:800px){.cover-document{grid-template-columns:.75fr 1.25fr}.cover-frame{padding:23px}.cover-copy{padding:32px 27px}.cover-visual{padding:22px}}
+@media(max-width:600px){#intro-view{min-height:calc(100svh - 32px);padding-top:22px;justify-content:flex-start}.cover-frame{padding:14px;border-radius:20px}.cover-document{grid-template-columns:1fr;min-height:0;border-radius:11px}.cover-copy{grid-row:1;padding:30px 24px}.cover-copy h1{font-size:28px;margin-top:24px}.cover-visual{padding:20px;min-height:150px}.logo-disc{max-width:160px}.cover-business{padding:26px 0;align-items:center;gap:15px}.cover-business img{width:65px;height:65px}.cover-business div{flex:1}.cover-business p{font-size:16px}.cover-validity{margin-bottom:23px}}
+@media print{#intro-view{min-height:0;padding-top:0}.cover-frame,.cover-visual{print-color-adjust:exact;-webkit-print-color-adjust:exact}.cover-open{display:none}.cover-document{min-height:430px}.cover-business{break-inside:avoid}}
+
+.logo-disc{background:transparent;border-radius:0;aspect-ratio:auto}.logo-disc img{width:100%;mix-blend-mode:multiply}
+
+.cover-visual .logo-disc img{mix-blend-mode:normal}
+
+/* Brand-colored hover states and a full-width details page accent. */
+:root{--brand-hover:#297ca0}
+.primary:hover,.contact:hover,.cover-open:hover,.contact-band .contact:hover{background:var(--brand-hover);color:white;letter-spacing:.015em;font-weight:500}
+body:has(#details-view:not([hidden]))::before{content:"";display:block;height:30px;background:var(--brand)}
+.footer-record{display:flex;align-items:center;gap:20px}
+.footer-studio-logo{display:block;flex:0 0 88px;width:88px;height:88px;object-fit:contain;mix-blend-mode:multiply}
+.footer-signature{min-width:0}
+@media(max-width:700px){.footer-record{gap:15px}.footer-studio-logo{flex-basis:68px;width:68px;height:68px}}
+@media print{body:has(#details-view:not([hidden]))::before{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Compact single-line business signature, matching Anna's reference. */
+.cover-business{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:18px;padding:25px 0;flex-wrap:nowrap}
+.cover-business p{margin:0;font-size:16px;line-height:1.5}
+.cover-business .cover-business-name{font-weight:500;white-space:nowrap}
+.cover-business-contact{white-space:nowrap}
+.cover-business img{display:block;width:52px;height:52px;flex:0 0 52px;object-fit:contain}
+@media(max-width:700px){.cover-business{gap:12px;flex-wrap:wrap;padding:22px 0}.cover-business-contact{white-space:normal;flex-basis:100%;text-align:center}.cover-business-name{order:1}.cover-business img{order:2;width:44px;height:44px;flex-basis:44px}}
 </style>
 </head>
 <body>
-<header class="masthead"><div class="brand"><strong>Anna Lovsky</strong><small>Lovsky UX Studio</small></div><div class="edition">Prepared for<span>Sara Cole · Eyecon</span></div></header>
+
 <main>
 <section id="intro-view" class="view" aria-labelledby="intro-title">
-  <div class="hero">
-    
-    
-    <h1 id="intro-title">Ongoing product design <span>for Eyecon.</span></h1>
-    <p class="intro">I’ve spent years working with product teams, figuring out what a brief really calls for and turning it into flows and screens. At Eyecon, I’d start by getting to know the product and its design rules, then use AI to help us move faster while I check and refine the work.</p>
-    
-    <div class="hero-actions"><a class="primary" href="#details">See how we’ll work together</a></div>
+  <div class="cover-frame">
+    <div class="cover-document">
+      <div class="cover-visual" aria-hidden="true"><div class="logo-disc"><img src="eyecon-logo.svg" alt="" width="280" height="280"></div></div>
+      <div class="cover-copy">
+        <p class="cover-recipient">A proposal for Sara Cole at Eyecon</p>
+        <p class="cover-sender">From Anna Lovsky</p>
+        <h1 id="intro-title">Ongoing product design for Eyecon</h1>
+        <p class="cover-description">Design support for new features and screen updates, from understanding the brief to feedback, refinements and&nbsp;handoff.</p>
+        <p class="cover-validity">Valid until 9 February 2027</p>
+        <a class="primary cover-open" href="#details">Let’s get started</a>
+      </div>
+    </div>
   </div>
+  <footer class="cover-business">
+    <p class="cover-business-contact"><a href="tel:+972544818315">054-4818315</a> · 25 Nikanor St., Apt. 11, Jerusalem</p>
+    <p class="cover-business-name">Lovsky UX Studio</p>
+    <img src="logo.png" alt="Lovsky UX Studio" width="52" height="52">
+  </footer>
 </section>
 <section id="details-view" class="view" hidden aria-labelledby="details-title">
   <div class="details-head">
@@ -117,7 +181,7 @@ p{text-wrap:pretty}
     <div class="contact-band"><h2>Let’s find the right rhythm.</h2><a class="contact" href="https://api.whatsapp.com/send?phone=972544818315" target="_blank" rel="noopener noreferrer">Get in touch on WhatsApp</a></div>
     <div class="footer-content">
       <div class="footer-resources"><div class="social"><a href="https://www.lovskyuxstudio.com" target="_blank" rel="noopener noreferrer">Website</a><a href="https://www.linkedin.com/in/anna-lovsky" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><button class="print" type="button" id="print">Print / Save PDF</button></div>
-      <div class="footer-record"><p>Anna Lovsky · Lovsky UX Studio</p><p class="draft">Prepared 9 December 2026. An initial proposal based on our conversation. We can fine-tune the scope and working arrangements as we move through the next steps.</p></div>
+      <div class="footer-record"><img class="footer-studio-logo" src="logo.png" alt="Lovsky UX Studio" width="88" height="88"><div class="footer-signature"><p>Anna Lovsky · Lovsky UX Studio</p><p class="draft">Prepared 9 December 2026. An initial proposal based on our conversation. We can fine-tune the scope and working arrangements as we move through the next steps.</p></div></div>
     </div>
   </footer>
 </section>
