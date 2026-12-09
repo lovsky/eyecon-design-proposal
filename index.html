@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="A proposal for ongoing product design support for Eyecon, by Anna Lovsky.">
+  <title>Eyecon × Anna Lovsky | Working together</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+:root{--ink:#202124;--brand:#3bb1e5;--line:#dce3ed;--paper:#fff;--ground:#f7f6f3;--soft:#edf8fd;--sans:"Helvetica Neue",Arial,sans-serif;--text:16px;--small:14px;--section:20px;--heading:32px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:5px}p{margin:0 0 16px}p:last-child{margin-bottom:0}h1,h2,h3{font-weight:500;line-height:1.3;margin:0}h2,h3{font-size:var(--section)}
+.masthead{background:var(--brand);color:white;min-height:155px;padding:27px max(28px,calc((100vw - 1080px)/2));display:flex;justify-content:space-between;align-items:flex-start;gap:24px}.brand,.edition,.brand strong,.brand small,.edition span{font-size:var(--text);font-weight:400;line-height:1.5;letter-spacing:normal;text-transform:none;color:white}.brand strong,.brand small,.edition span{display:block}.edition{text-align:right}
+main{position:relative;max-width:1080px;margin:-48px auto 0;padding:0 28px 56px}.view[hidden]{display:none}.hero,.details-head{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:40px 44px}.hero h1{font-size:clamp(32px,4.8vw,55px);letter-spacing:0px;margin:0 0 24px;max-width:850px}.hero h1 span{color:var(--ink)}.intro{max-width:690px;font-size:var(--text);color:var(--ink)}.hero-actions{margin-top:27px}.primary,.contact{display:inline-block;background:var(--brand);color:white;border-radius:30px;padding:12px 24px;text-decoration:none;font-size:var(--text)}.primary:hover,.contact:hover{color:white;background:var(--ink)}
+.details-head{padding:28px 30px;margin-bottom:22px}.details-head h1{font-size:var(--heading);letter-spacing:0px;margin-bottom:23px}.offer{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;background:var(--soft);border-radius:14px;padding:23px 24px}.offer-title,.offer-note,.price small{font-size:var(--text);font-weight:400;color:var(--ink)}.price{text-align:right;line-height:1.4;white-space:nowrap}.price strong{font-size:var(--heading);font-weight:500;letter-spacing:0px}.price .currency{font-size:var(--heading);font-weight:500;margin-right:5px}.price small{display:block;margin-top:5px}.alternatives{margin-top:23px}.alternatives h2{margin-bottom:12px}.alternatives p{font-size:var(--text);margin:0 0 7px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;align-self:start}.card-title{font-size:var(--section);padding:21px 24px 17px;border-bottom:1px solid var(--line)}.card .body{padding:20px 24px 24px;color:var(--ink);font-size:var(--text)}.body strong{font-weight:500}.section-top{margin:31px 0 15px}.section-top h2{font-size:var(--section)}.work{padding:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.example{min-width:0}.example+.example{border-left:1px solid var(--line);padding-left:24px}.example h3{font-size:var(--section);margin-bottom:15px}.example p,.example a{font-size:var(--text);color:var(--ink)}.example p{margin-bottom:16px}.example a:hover{text-decoration-thickness:2px}
+.closing{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:28px 0 8px}.closing h2{font-size:var(--section);margin-bottom:10px}.social{display:flex;gap:20px;font-size:var(--text)}.closing-actions{display:flex;flex-direction:column;align-items:flex-end;gap:12px}.print{background:none;border:0;padding:4px 0;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:4px;font-size:var(--text)}.footer{border-top:1px solid var(--line);padding-top:20px;margin-top:20px;font-size:var(--small)}.draft{font-size:var(--small);margin-top:14px;max-width:750px}
+@media(max-width:700px){.masthead{min-height:145px;padding:22px;gap:16px}.brand,.edition,.brand strong,.brand small,.edition span{font-size:var(--small)}.edition{max-width:150px}main{padding:0 16px 32px;margin-top:-37px}.hero{padding:27px 23px}.hero h1{font-size:32px;letter-spacing:0px}.hero-actions{margin-top:22px}.details-head{padding:24px 21px}.details-head h1{font-size:var(--heading)}.offer{grid-template-columns:1fr;gap:16px;padding:19px}.price{text-align:left}.alternatives p{line-height:1.8}.cards{grid-template-columns:1fr;gap:18px}.card-title{padding:20px 22px 16px}.card .body{padding:18px 22px 23px}.work{grid-template-columns:1fr;gap:23px;padding:23px}.example+.example{border-left:0;border-top:1px solid var(--line);padding:23px 0 0}.closing{display:block}.closing-actions{align-items:flex-start;margin-top:22px}.contact{white-space:normal}.social{gap:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white}.masthead{min-height:85px;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{margin:0;padding:18px 0}.view[hidden]{display:block!important}.hero-actions,.closing-actions,.social,.draft{display:none!important}.hero{border:0;padding:22px}.hero h1{font-size:32px}.details-head{border:0;padding:20px 0}.offer{print-color-adjust:exact;-webkit-print-color-adjust:exact}.cards{display:block}.card{break-inside:avoid;margin-bottom:16px}.work{grid-template-columns:1fr}.example+.example{border-left:0;border-top:1px solid var(--line);padding:18px 0 0}.view:first-of-type{break-after:page}.closing{break-inside:avoid}}
+
+.retainer-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.retainer-plan{padding:22px;border:1px solid var(--line);border-radius:12px}.retainer-plan p{margin:0;font-size:16px}.retainer-plan .retainer-price{font-size:24px;font-weight:500;line-height:1.4;margin-top:14px}.retainer-price span{display:block;font-size:16px;font-weight:400}.retainer-note{font-size:16px;margin-top:22px;padding-top:17px;border-top:1px solid var(--line)}
+@media(max-width:700px){.retainer-plans{grid-template-columns:1fr;gap:12px}.retainer-plan{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px}.retainer-plan .retainer-price{margin:0}.retainer-price{text-align:right}}
+@media print{.retainer-plans{grid-template-columns:repeat(3,minmax(0,1fr))}.retainer-plan{display:block;break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}.retainer-price{text-align:left}.retainer-plan .retainer-price{margin-top:14px}}
+
+.proposal-footer{margin-top:28px;background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden}.contact-band{background:var(--brand);color:white;padding:28px 30px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact-band h2{font-size:24px}.contact-band .contact{background:white;color:var(--ink);white-space:normal;text-align:center}.contact-band .contact:hover{background:var(--ink);color:white}.footer-content{padding:28px 30px}.footer-resources{display:flex;justify-content:space-between;align-items:center;gap:22px}.footer-record{border-top:1px solid var(--line);padding-top:20px;margin-top:25px}.footer-record p{font-size:16px;margin:0}.footer-record .draft{font-size:16px;margin-top:12px}
+@media(max-width:700px){.contact-band{padding:23px;flex-direction:column;align-items:flex-start;gap:20px}.footer-content{padding:23px}.footer-resources{flex-direction:column;align-items:flex-start;gap:20px}}
+@media print{.proposal-footer{break-inside:avoid}.contact-band{print-color-adjust:exact;-webkit-print-color-adjust:exact}.contact-band .contact,.footer-resources{display:none}.footer-record{margin-top:0;padding-top:0;border:0}}
+
+.details-head h1{margin-bottom:8px}.retainer-subtitle{font-size:16px;margin:0 0 26px}.retainer-plan{background:white}
+
+/* Header and opening surface share one calm background. */
+.masthead{background:var(--ground);color:var(--ink)}
+.brand,.edition,.brand strong,.brand small,.edition span{color:var(--ink)}
+.hero,.details-head{background:var(--ground);border:0;border-radius:0;box-shadow:none}
+
+/* Match the shared main content edge after removing the opening card. */
+.masthead{padding-inline:max(28px,calc((100vw - 1024px)/2))}
+.hero{padding:40px 0}
+.details-head{padding:28px 0}
+@media(max-width:700px){.masthead{padding-inline:16px}.hero{padding:27px 0}.details-head{padding:24px 0}}
+
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:850px){.cards{grid-template-columns:1fr}}
+
+/* Selected header Crazy 8 option 5: centered blue identity band. */
+.masthead{width:calc(100% - 64px);max-width:650px;min-height:0;margin:26px auto 0;padding:20px 26px;border-radius:30px;background:var(--brand);color:white;align-items:center}
+.brand,.edition,.brand strong,.brand small,.edition span{color:white}
+main{margin:0 auto}
+.hero{text-align:center;padding:72px 0 40px}
+.hero h1,.hero .intro{margin-inline:auto}
+@media(max-width:700px){.masthead{width:calc(100% - 46px);margin-top:23px;padding:19px;border-radius:22px;gap:18px}.hero{padding:52px 7px 32px}main{margin-top:0}}
+@media print{.masthead{margin-top:0;min-height:0}.hero{text-align:center}}
+
+/* Selected header Crazy 8 option 1: compact full-width blue strip. */
+.masthead{width:100%;max-width:none;min-height:0;margin:0;padding:22px max(28px,calc((100vw - 1024px)/2));border-radius:0;background:var(--brand);color:white;align-items:center}
+.brand,.edition,.brand strong,.brand small,.edition span{color:white;letter-spacing:0px}
+@media(max-width:700px){.masthead{width:100%;margin:0;padding:21px 16px;border-radius:0;gap:18px}}
+
+/* White-on-color text: Anna's 1.5% tracking and Medium weight. */
+.masthead,.brand,.edition,.brand strong,.brand small,.edition span,
+.primary,.contact,.contact-band h2{letter-spacing:.015em;font-weight:500}
+/* The footer button is dark text on white until hover. */
+.contact-band .contact{letter-spacing:0px;font-weight:400}
+.contact-band .contact:hover{letter-spacing:.015em;font-weight:500}
+
+/* Relevant work reads as a connected story across full-width rows. */
+.work{display:block;padding:28px}
+.example{display:grid;grid-template-columns:minmax(190px,.7fr) minmax(0,1.6fr);gap:32px}
+.example h3{margin:0}
+.example+.example{border-left:0;border-top:1px solid var(--line);padding:26px 0 0;margin-top:26px}
+.example .confidential{font-size:14px;margin-top:14px}
+.work-outlook{margin:28px 0 0;padding-top:24px;border-top:1px solid var(--line);font-size:16px;max-width:760px}
+@media(max-width:700px){.work{padding:23px}.example{grid-template-columns:1fr;gap:16px}.example+.example{padding-top:23px;margin-top:23px}}
+@media print{.example{break-inside:avoid}}
+
+/* Avoid isolated last words without imposing fixed line breaks. */
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="brand"><strong>Anna Lovsky</strong><small>Lovsky UX Studio</small></div><div class="edition">Prepared for<span>Sara Cole · Eyecon</span></div></header>
+<main>
+<section id="intro-view" class="view" aria-labelledby="intro-title">
+  <div class="hero">
+    
+    
+    <h1 id="intro-title">Ongoing product design <span>for Eyecon.</span></h1>
+    <p class="intro">I’ve spent years working with product teams, figuring out what a brief really calls for and turning it into flows and screens. At Eyecon, I’d start by getting to know the product and its design rules, then use AI to help us move faster while I check and refine the work.</p>
+    
+    <div class="hero-actions"><a class="primary" href="#details">See how we’ll work together</a></div>
+  </div>
+</section>
+<section id="details-view" class="view" hidden aria-labelledby="details-title">
+  <div class="details-head">
+    <h1 id="details-title">How we’ll work together</h1>
+    <p class="retainer-subtitle">Monthly retainer · All prices before applicable VAT.</p>
+    <div class="retainer-plans" aria-label="Monthly retainer options">
+      <div class="retainer-plan"><p>10 hours per week</p><p class="retainer-price">₪16,467<span>per month</span></p></div>
+      <div class="retainer-plan"><p>15 hours per week</p><p class="retainer-price">₪24,700<span>per month</span></p></div>
+      <div class="retainer-plan"><p>20 hours per week</p><p class="retainer-price">₪32,933<span>per month</span></p></div>
+    </div>
+
+  </div>
+  <section class="cards" aria-label="Engagement details">
+    <article class="card"><h2 class="card-title">From a brief to screens</h2><div class="body"><p>I’m used to taking a brief, working out the flow and edge cases, and turning it into screens that fit an existing product. That includes feedback, handoff and design review with your team; production development is separate.</p></div></article>
+    <article class="card"><h2 class="card-title">A foundation we keep improving</h2><div class="body"><p>In the first month, I’ll learn the product and refine the design-system guidance in Markdown alongside the design work. I’ll then check AI-generated screens against those rules and update the guidance when issues recur, so each iteration has a clearer starting point.</p></div></article>
+    <article class="card"><h2 class="card-title">Availability that fits the work</h2><div class="body"><p>We’ll agree on regular availability and office visits. With advance planning, I can reserve longer blocks, including two consecutive days. The retainer allows small workload fluctuations; if the scope or ongoing capacity needs to change, we’ll agree on it first.</p></div></article>
+  </section>
+  <div class="section-top"><h2>Relevant work</h2></div>
+  <section class="card" aria-label="Relevant work examples"><div class="work">
+    <article class="example"><h3>Frontegg | Features from brief to handoff</h3><div><p>I’ve spent years working with product teams on complex systems. For example, at Frontegg, I took features through UX, screen design and handoff, including Custom Roles, User Migration and Custom&nbsp;Domain.</p><a href="https://www.lovskyuxstudio.com/frontegg" target="_blank" rel="noopener noreferrer">See the features</a></div></article>
+    <article class="example"><h3>Myop | Working at the team’s pace</h3><div><p>At Myop, I worked in short design cycles within an existing product. For Compare, the hands-on design took about a working day. The full cycle took a little longer, allowing time for feedback, discussion and refinements before&nbsp;handoff.</p><a href="https://www.lovskyuxstudio.com/myop" target="_blank" rel="noopener noreferrer">Read about my work at Myop</a></div></article>
+    <article class="example"><h3>FullProof & Vyuit | A process the team can keep using</h3><div><p>These projects called for a reusable design approach rather than a large batch of screens. I developed the context, design rules and guardrails for continued work with AI, checking the output and refining the guidance as we went.</p></div></article>
+    <p class="work-outlook">I’d look forward to getting to know Eyecon and building on your existing workflow, so we can produce screens quickly and consistently.</p>
+  </div></section>
+  <footer class="proposal-footer">
+    <div class="contact-band"><h2>Let’s find the right rhythm.</h2><a class="contact" href="https://api.whatsapp.com/send?phone=972544818315" target="_blank" rel="noopener noreferrer">Get in touch on WhatsApp</a></div>
+    <div class="footer-content">
+      <div class="footer-resources"><div class="social"><a href="https://www.lovskyuxstudio.com" target="_blank" rel="noopener noreferrer">Website</a><a href="https://www.linkedin.com/in/anna-lovsky" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><button class="print" type="button" id="print">Print / Save PDF</button></div>
+      <div class="footer-record"><p>Anna Lovsky · Lovsky UX Studio</p><p class="draft">Prepared 9 December 2026. An initial proposal based on our conversation. We can fine-tune the scope and working arrangements as we move through the next steps.</p></div>
+    </div>
+  </footer>
+</section>
+</main>
+<script>
+const views={intro:document.querySelector('#intro-view'),details:document.querySelector('#details-view')};
+function navigate(){const active=location.hash==='#details'?'details':'intro';for(const [key,view] of Object.entries(views))view.hidden=key!==active;window.scrollTo(0,0);document.title=active==='intro'?'Eyecon × Anna Lovsky | Introduction':'Eyecon × Anna Lovsky | Working together';}
+window.addEventListener('hashchange',navigate);navigate();
+document.querySelector('#print').addEventListener('click',()=>window.print());
+</script>
+</body></html>
